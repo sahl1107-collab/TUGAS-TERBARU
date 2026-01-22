@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background: #a61473;
+  background: linear-gradient(
+    90deg,
+    rgba(166, 20, 115, 1) 4%,
+    rgba(5, 242, 242, 1) 100%
+  );
+}
+/* .container {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+} */
+.container img {
+  width: 400px;
+}
+.container img {
+  margin-left: 114vh;
+  margin-top: 10vh;
+}
+.container h1 {
+  color: #ffffff;
+  margin-top: -45vh;
+  margin-left: 25vh;
+  font-family: "Lato", sans-serif;
+}
+.container p {
+  color: #ffffff;
+  margin-top: 4vh;
+  margin-left: 25vh;
+  font-family: "Lato", sans-serif;
+}
+.container button {
+  color: #a61473;
+  width: 100px;
+  height: 35px;
+  border-radius: 4px;
+  margin-top: 4vh;
+  margin-left: 25vh;
+}
+/* bagian bawah */
+.bawah h1 {
+  color: #ffffff;
+  margin-left: 25vh;
+  margin-top: 25vh;
+  font-family: "Lato", sans-serif;
+}
+.product {
+  margin: 0 10%;
+}
+/* card one */
+.card-one {
+  /* background-color: red; */
+  margin-top: 8vh;
+  width: 200px;
+}
+.card-one img {
+  width: 100%;
+  /* From https://css.glass */
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+.teks-one {
+  /* margin-left: 25vh;
+  margin-top: 4vh; */
+  font-family: "Lato", sans-serif;
+}
+.teks-two {
+  font-family: "Lato", sans-serif;
+}
+.teks-three {
+  font-family: "Lato", sans-serif;
+}
+.teks-four {
+  margin-bottom: 10vh;
+  font-family: "Lato", sans-serif;
+}
+.card-one span {
+  text-decoration: line-through;
+}
+.card-one button {
+  color: #ffffff;
+  background-color: #a61473;
+}
+.float-left {
+  float: left;
+}
+
+.card-one img {
+  width: 100%;
+}
+.card-two img {
+  width: 100%;
+}
+.space-1 {
+  margin-left: 8vh;
+}
+.space-2 {
+  margin-left: 8vh;
+}
+.space-2 img {
+  height: 31.9vh;
+}
+.space-3 {
+  margin-left: 8vh;
+}
+.space-3 img {
+  /* width: 35.5vh; */
+  height: 31.9vh;
+}
+.space-4 {
+  margin-left: 8vh;
+}
+.teks-one button {
+  padding: 0.25vh 0.25vw;
+  border-radius: 1vh;
+}
+.teks-two button {
+  padding: 0.25vh 0.25vw;
+  border-radius: 1vh;
+}
+.teks-three button {
+  padding: 0.25vh 0.25vw;
+  border-radius: 1vh;
+}
+.teks-four button {
+  padding: 0.25vh 0.25vw;
+  border-radius: 1vh;
+}

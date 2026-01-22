@@ -1,0 +1,32 @@
+.container {
+  background-color: yellow;
+}
+.container img {
+  float: right;
+}
+.section2 {
+  clear: right;
+}
+.box {
+  width: 400px;
+  height: 400px;
+  background-color: red;
+
+  margin: 6px;
+  float: left;
+}
+.box-two {
+  width: 400px;
+  height: 400px;
+  background-color: red;
+
+  margin: 6px;
+  clear: left;
+}
+.section3 {
+  background-color: brown;
+  overflow: auto;
+}
+.section3 img {
+  float: left;
+}
