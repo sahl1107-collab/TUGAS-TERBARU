@@ -1,0 +1,36 @@
+.visible {
+  background-color: red;
+  width: 200px;
+  height: 50px;
+  overflow: visible;
+}
+.hidden {
+  background-color: yellow;
+  width: 200px;
+  height: 50px;
+  overflow: hidden;
+}
+.scroll {
+  background-color: green;
+  width: 200px;
+  height: 50px;
+  overflow: scroll;
+}
+.auto {
+  background-color: blue;
+  width: 200px;
+  height: 50px;
+  overflow: auto;
+}
+.sumbu-y {
+  background-color: red;
+  width: 200px;
+  height: 50px;
+  overflow-y: scroll;
+}
+.sumbu-x {
+  background-color: green;
+  width: 200px;
+  height: 50px;
+  overflow-x: scroll;
+}

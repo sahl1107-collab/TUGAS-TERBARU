@@ -1,0 +1,20 @@
+.container {
+  background-color: blue;
+  display: flex;
+  overflow-x: scroll;
+  width: 50vh;
+}
+.text {
+  background-color: red;
+  width: 25vh;
+  overflow-x: scroll;
+}
+.garis-hr {
+  height: 40px;
+}
+.text-full {
+  background-color: bisque;
+  overflow-y: scroll;
+  width: 50vh;
+  height: 30vh;
+}
