@@ -9,12 +9,16 @@
   width: 25vh;
   overflow-x: scroll;
 }
-.garis-hr {
+/* .garis-hr {
   height: 40px;
-}
+} */
 .text-full {
   background-color: bisque;
   overflow-y: scroll;
   width: 50vh;
   height: 30vh;
+}
+.box {
+  color: white;
+  border-right: 1px solid white;
 }

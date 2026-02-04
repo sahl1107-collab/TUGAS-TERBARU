@@ -1,0 +1,27 @@
+/* inline tidak bisa diatur height dan width */
+/* block bisa diatur height dan width */
+span {
+  background-color: red;
+  /* display: block; */
+}
+
+div {
+  background-color: yellow;
+
+  /* display: inline; */
+}
+
+a {
+  background-color: green;
+  /* display: block; */
+}
+
+h1 {
+  background-color: aquamarine;
+  /* display: inline; */
+}
+
+p {
+  background-color: bisque;
+  /* display: inline; */
+}
